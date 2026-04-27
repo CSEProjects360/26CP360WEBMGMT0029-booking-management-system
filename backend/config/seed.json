@@ -1,0 +1,485 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Booking Properties",
+    "Booking Tenants",
+    "Booking Leases",
+    "Booking Maintenance Tickets",
+    "Booking Utility Bills"
+  ],
+  "departments": [
+    "Property Admin",
+    "Broker",
+    "Tenant Manager",
+    "Maintenance Staff"
+  ],
+  "records": [
+    {
+      "title": "Booking Lease Renewal",
+      "description": "Property Code: BP-2026-0001 | Name: Aarav Sharma | Category: Booking Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Booking Maintenance Ticket",
+      "description": "Property Code: BP-2026-0002 | Name: Diya Patel | Category: Booking Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Booking Visitor Entry",
+      "description": "Property Code: BP-2026-0003 | Name: Rohan Mehta | Category: Booking Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Booking Apartment Unit",
+      "description": "Property Code: BP-2026-0004 | Name: Ananya Rao | Category: Booking Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Booking Lease Renewal",
+      "description": "Property Code: BP-2026-0005 | Name: Kabir Singh | Category: Booking Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Booking Maintenance Ticket",
+      "description": "Property Code: BP-2026-0006 | Name: Isha Nair | Category: Booking Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Booking Visitor Entry",
+      "description": "Property Code: BP-2026-0007 | Name: Arjun Verma | Category: Booking Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Booking Apartment Unit",
+      "description": "Property Code: BP-2026-0008 | Name: Meera Iyer | Category: Booking Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Booking Lease Renewal",
+      "description": "Property Code: BP-2026-0009 | Name: Vivaan Joshi | Category: Booking Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Booking Maintenance Ticket",
+      "description": "Property Code: BP-2026-0010 | Name: Sara Khan | Category: Booking Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Assign Tenant",
+      "amount": 100,
+      "note": "Assign Tenant for booking management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Renew Lease",
+      "amount": 200,
+      "note": "Renew Lease for booking management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Resolve Complaint",
+      "amount": 300,
+      "note": "Resolve Complaint for booking management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "BookingProperty",
+      "plural": "Booking Properties",
+      "route": "/booking-properties",
+      "seed": [
+        {
+          "propertyCode": "BP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Booking Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "location": "Pune",
+          "propertyType": "Booking Operations",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "propertyCode": "BP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Booking Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "location": "Mumbai",
+          "propertyType": "Booking Service",
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "propertyCode": "BP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Booking Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "location": "Bengaluru",
+          "propertyType": "Booking Review",
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "propertyCode": "BP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Booking Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "location": "Hyderabad",
+          "propertyType": "Booking Support",
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "propertyCode": "BP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Booking Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "location": "Ahmedabad",
+          "propertyType": "Booking Operations",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "propertyCode": "BP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Booking Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "location": "Jaipur",
+          "propertyType": "Booking Service",
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "propertyCode": "BP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Booking Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "location": "Chennai",
+          "propertyType": "Booking Review",
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "propertyCode": "BP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Booking Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "location": "Kochi",
+          "propertyType": "Booking Support",
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "propertyCode": "BP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Booking Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "location": "Indore",
+          "propertyType": "Booking Operations",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "propertyCode": "BP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Booking Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "location": "Lucknow",
+          "propertyType": "Booking Service",
+          "title": "Booking Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "BookingTenant",
+      "plural": "Booking Tenants",
+      "route": "/booking-tenants",
+      "seed": [
+        {
+          "tenantCode": "BT-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Booking Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "moveInDate": "2026-05-01",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "tenantCode": "BT-2026-0002",
+          "name": "Diya Patel",
+          "category": "Booking Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "moveInDate": "2026-05-02",
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "tenantCode": "BT-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Booking Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "moveInDate": "2026-05-03",
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "tenantCode": "BT-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Booking Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "moveInDate": "2026-05-04",
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "tenantCode": "BT-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Booking Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "moveInDate": "2026-05-05",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "tenantCode": "BT-2026-0006",
+          "name": "Isha Nair",
+          "category": "Booking Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "moveInDate": "2026-05-06",
+          "title": "Booking Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "BookingLease",
+      "plural": "Booking Leases",
+      "route": "/booking-leases",
+      "seed": [
+        {
+          "leaseCode": "BL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Booking Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "leaseNo": "BL-2026-0001",
+          "startDate": "2026-05-01",
+          "rentAmount": 1250,
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "leaseCode": "BL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Booking Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "leaseNo": "BL-2026-0002",
+          "startDate": "2026-05-02",
+          "rentAmount": 2500,
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "leaseCode": "BL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Booking Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "leaseNo": "BL-2026-0003",
+          "startDate": "2026-05-03",
+          "rentAmount": 3750,
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "leaseCode": "BL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Booking Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "leaseNo": "BL-2026-0004",
+          "startDate": "2026-05-04",
+          "rentAmount": 5000,
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "leaseCode": "BL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Booking Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "leaseNo": "BL-2026-0005",
+          "startDate": "2026-05-05",
+          "rentAmount": 6250,
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "leaseCode": "BL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Booking Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "leaseNo": "BL-2026-0006",
+          "startDate": "2026-05-06",
+          "rentAmount": 7500,
+          "title": "Booking Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "BookingMaintenanceTicket",
+      "plural": "Booking Maintenance Tickets",
+      "route": "/booking-maintenance-tickets",
+      "seed": [
+        {
+          "maintenanceTicketCode": "BMT-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Booking Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "ticketNo": "BMT-2026-0001",
+          "issueType": "Booking Operations",
+          "priority": "High",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "maintenanceTicketCode": "BMT-2026-0002",
+          "name": "Diya Patel",
+          "category": "Booking Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "ticketNo": "BMT-2026-0002",
+          "issueType": "Booking Service",
+          "priority": "Medium",
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "maintenanceTicketCode": "BMT-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Booking Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "ticketNo": "BMT-2026-0003",
+          "issueType": "Booking Review",
+          "priority": "Low",
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "maintenanceTicketCode": "BMT-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Booking Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "ticketNo": "BMT-2026-0004",
+          "issueType": "Booking Support",
+          "priority": "Critical",
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "maintenanceTicketCode": "BMT-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Booking Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "ticketNo": "BMT-2026-0005",
+          "issueType": "Booking Operations",
+          "priority": "High",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "maintenanceTicketCode": "BMT-2026-0006",
+          "name": "Isha Nair",
+          "category": "Booking Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "ticketNo": "BMT-2026-0006",
+          "issueType": "Booking Service",
+          "priority": "Medium",
+          "title": "Booking Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "BookingUtilityBill",
+      "plural": "Booking Utility Bills",
+      "route": "/booking-utility-bills",
+      "seed": [
+        {
+          "utilityBillCode": "BUB-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Booking Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "billNo": "BUB-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "utilityBillCode": "BUB-2026-0002",
+          "name": "Diya Patel",
+          "category": "Booking Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "billNo": "BUB-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Booking Maintenance Ticket"
+        },
+        {
+          "utilityBillCode": "BUB-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Booking Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "billNo": "BUB-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Booking Visitor Entry"
+        },
+        {
+          "utilityBillCode": "BUB-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Booking Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "billNo": "BUB-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Booking Apartment Unit"
+        },
+        {
+          "utilityBillCode": "BUB-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Booking Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "billNo": "BUB-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Booking Lease Renewal"
+        },
+        {
+          "utilityBillCode": "BUB-2026-0006",
+          "name": "Isha Nair",
+          "category": "Booking Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "billNo": "BUB-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Booking Maintenance Ticket"
+        }
+      ]
+    }
+  ]
+}
